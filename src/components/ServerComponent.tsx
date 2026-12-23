@@ -14,7 +14,7 @@ const ServerComponent = ({
   increment,
 }: ServerComponentProps) => {
   return (
-    <div className="flex flex-col gap-4 p-6 bg-zinc-50 dark:bg-zinc-900 rounded-lg border border-zinc-200 dark:border-zinc-800">
+    <div className="flex flex-col gap-4 rounded-lg border border-zinc-200 bg-zinc-50 p-6 dark:border-zinc-800 dark:bg-zinc-900">
       <div className="flex items-center justify-between">
         <span className="text-sm font-medium text-zinc-600 dark:text-zinc-400">
           {label}:
@@ -25,7 +25,7 @@ const ServerComponent = ({
       </div>
       <button
         aria-label={label}
-        className="px-4 py-2 bg-green-600 hover:bg-green-700 text-white font-medium rounded-md transition-colors cursor-not-allowed opacity-75"
+        className="cursor-not-allowed rounded-md bg-green-600 px-4 py-2 font-medium text-white opacity-75 transition-colors hover:bg-green-700"
         disabled
       >
         {increment} (Server Component - Static)
@@ -35,4 +35,3 @@ const ServerComponent = ({
 };
 
 export default ServerComponent;
-

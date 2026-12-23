@@ -1,5 +1,4 @@
-import { syncJSON } from "@intlayer/sync-json-plugin";
-import { type IntlayerConfig, Locales } from "intlayer";
+import { type IntlayerConfig, Locales } from 'intlayer';
 
 const config: IntlayerConfig = {
   internationalization: {
@@ -7,13 +6,14 @@ const config: IntlayerConfig = {
     defaultLocale: Locales.ENGLISH,
   },
   ai: {
-    model: "gpt-5-mini",
+    model: 'gpt-5.6-terra',
     apiKey: process.env.OPENAI_API_KEY,
   },
-  plugins: [
-    syncJSON({
-      source: ({ key, locale }) => `./locales/${locale}/${key}.json`,
-    }),
+  content: [
+    {
+      format: 'next-intl',
+      content: ({ key, locale }) => `./locales/${locale}/${key}.json`,
+    },
   ],
 };
 

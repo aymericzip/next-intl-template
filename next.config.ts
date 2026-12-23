@@ -1,10 +1,8 @@
-import type { NextConfig } from "next";
-import createNextIntlPlugin from "next-intl/plugin";
+import { createNextIntlPlugin } from '@intlayer/next-intl/plugin';
+import type { NextConfig } from 'next';
 
-const withNextIntl = createNextIntlPlugin("./src/i18n.ts");
+const withIntlayer = createNextIntlPlugin();
 
-const nextConfig: NextConfig = {
-  /* config options here */
-};
+const nextConfig: NextConfig = {};
 
-export default withNextIntl(nextConfig);
+export default withIntlayer(nextConfig);
