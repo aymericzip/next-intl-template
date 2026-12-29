@@ -9,16 +9,16 @@
     "start": "next start"
   },
   "dependencies": {
-    "@intlayer/next-intl": "canary",
-    "intlayer": "canary",
+    "@intlayer/next-intl": "latest",
+    "intlayer": "latest",
     "next": "16.5.3",
-    "next-intlayer": "canary",
+    "next-intlayer": "latest",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@intlayer/ai": "canary",
-    "@intlayer/swc": "canary",
+    "@intlayer/ai": "latest",
+    "@intlayer/swc": "latest",
     "@tailwindcss/postcss": "4.3.5",
     "@types/node": "^26",
     "@types/react": "19.3.4",
